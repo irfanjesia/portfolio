@@ -15,6 +15,16 @@
   "navigation": {
     "label": "Portfolio pages",
     "projects": "Projects",
-    "about": "About"
+    "about": "About",
+    "returnHome": "Return home",
+    "returnProjects": "Return to projects"
+  },
+  "projectDetail": {
+    "title": "Project details",
+    "label": "Project: {{slug}}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you requested does not exist."
   }
 }

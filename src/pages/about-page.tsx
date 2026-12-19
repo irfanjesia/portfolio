@@ -1,16 +1,21 @@
+import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 
 import { Container } from '../components/layout/container'
 
 export function AboutPage() {
+  const { t } = useTranslation()
+
   return (
     <div className="py-12 sm:py-16">
       <Container>
         <div className="space-y-4">
-          <h1 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">About</h1>
+          <h1 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
+            {t('navigation.about')}
+          </h1>
 
           <Link to="/" className="inline-block text-accent hover:underline">
-            Return home
+            {t('navigation.returnHome')}
           </Link>
         </div>
       </Container>
