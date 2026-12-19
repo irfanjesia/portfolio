@@ -1,0 +1,30 @@
+{
+  "home": {
+    "title": "Portfolio",
+    "role": "Fullstack Developer"
+  },
+  "theme": {
+    "label": "Theme: {{theme}}",
+    "switchTo": "Switch to {{theme}}",
+    "daylight": "Daylight",
+    "midnight": "Midnight"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "navigation": {
+    "label": "Portfolio pages",
+    "projects": "Projects",
+    "about": "About",
+    "returnHome": "Return home",
+    "returnProjects": "Return to projects"
+  },
+  "projectDetail": {
+    "title": "Project details",
+    "label": "Project: {{slug}}"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you requested does not exist."
+  }
+}

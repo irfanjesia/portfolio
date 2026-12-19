@@ -1,0 +1,30 @@
+{
+  "home": {
+    "title": "Portofolio",
+    "role": "Pengembang Fullstack"
+  },
+  "theme": {
+    "label": "Tema: {{theme}}",
+    "switchTo": "Ganti ke {{theme}}",
+    "daylight": "Daylight",
+    "midnight": "Midnight"
+  },
+  "language": {
+    "label": "Bahasa"
+  },
+  "navigation": {
+    "label": "Halaman portofolio",
+    "projects": "Proyek",
+    "about": "Tentang",
+    "returnHome": "Kembali ke beranda",
+    "returnProjects": "Kembali ke proyek"
+  },
+  "projectDetail": {
+    "title": "Detail proyek",
+    "label": "Proyek: {{slug}}"
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "description": "Halaman yang Anda cari tidak tersedia."
+  }
+}
