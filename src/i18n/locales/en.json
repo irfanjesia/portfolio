@@ -1,0 +1,20 @@
+{
+  "home": {
+    "title": "Portfolio",
+    "role": "Fullstack Developer"
+  },
+  "theme": {
+    "label": "Theme: {{theme}}",
+    "switchTo": "Switch to {{theme}}",
+    "daylight": "Daylight",
+    "midnight": "Midnight"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "navigation": {
+    "label": "Portfolio pages",
+    "projects": "Projects",
+    "about": "About"
+  }
+}
