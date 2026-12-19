@@ -7,9 +7,15 @@ function App() {
     <main className="flex min-h-screen items-center justify-center p-6">
       <section className="w-full max-w-md space-y-6 rounded-2xl border border-border bg-surface p-8">
         <div className="space-y-2">
-          <h1 className="text-2xl font-semibold">Portfolio</h1>
+          <h1 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
+            Portfolio
+          </h1>
 
-          <p className="text-muted">Irfan Jesia Abyakta — Fullstack Developer</p>
+          <p className="text-sm leading-relaxed text-muted">
+            Irfan Jesia Abyakta — Fullstack Developer
+          </p>
+
+          <p className="font-mono text-xs text-muted">Theme: {theme}</p>
         </div>
 
         <button
