@@ -1,1 +1,38 @@
 @import 'tailwindcss';
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+}
+
+:root {
+  color-scheme: light;
+
+  --background: #f7f9fc;
+  --surface: #ffffff;
+  --foreground: #17212e;
+  --muted: #526174;
+  --accent: #245bc2;
+  --border: #dce3ec;
+}
+
+:root[data-theme='midnight'] {
+  color-scheme: dark;
+
+  --background: #101419;
+  --surface: #1a212a;
+  --foreground: #f2f4f7;
+  --muted: #9aa5b3;
+  --accent: #79a9ff;
+  --border: #334155;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
