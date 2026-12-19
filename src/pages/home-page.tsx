@@ -1,3 +1,5 @@
+import { Link } from 'react-router'
+
 import { Container } from '../components/layout/container'
 import { useTheme } from '../hooks/use-theme'
 
@@ -27,6 +29,16 @@ export function HomePage() {
           >
             Switch to {theme === 'midnight' ? 'Daylight' : 'Midnight'}
           </button>
+
+          <nav aria-label="Portfolio pages" className="flex flex-wrap gap-4 text-sm">
+            <Link to="/projects" className="text-accent hover:underline">
+              Projects
+            </Link>
+
+            <Link to="/about" className="text-accent hover:underline">
+              About
+            </Link>
+          </nav>
         </section>
       </Container>
     </div>
